@@ -1,0 +1,5 @@
+kind,name,action,source,destination,security_profile,log_end,translation
+security,Allow-Web,allow,any,web,none,no,
+security,Protected-App,allow,app-users,app-server,strict,yes,
+nat,Broad-NAT,,any,any,,,dynamic-ip
+nat,Scoped-NAT,,internal-net,internet,,,dynamic-ip
